@@ -1,571 +1,231 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>João Gabriel | Agentes de IA, automação, sites e marketing</title>
-<meta name="description" content="João Gabriel, da JGA Serviços de IA: agentes de IA, automação, sites, vídeo e marketing com IA pra pequeno negócio. Veja os serviços, os trabalhos e pegue materiais grátis.">
-<meta name="theme-color" content="#17120e">
-<meta property="og:title" content="João Gabriel | Agentes de IA, automação, sites e marketing">
-<meta property="og:description" content="Serviços de IA pro seu negócio, trabalhos reais e materiais grátis sobre agentes de IA com Claude.">
-<meta property="og:image" content="assets/t/duo-site.jpg">
-<link rel="icon" href="assets/joao.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bônus do João Agents IA BR | @gojira.ai.1998</title>
+<meta name="description" content="Os bônus dos posts do @gojira.ai.1998: materiais grátis sobre agentes de IA e Claude, dicas de renda no YouTube com IA e o PDF do nicho ao canal monetizado.">
+<meta property="og:title" content="Bônus do João Agents IA BR">
+<meta property="og:description" content="Comentou no post? Os materiais grátis estão aqui.">
+<meta property="og:image" content="assets/jabr-av.webp">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="assets/jabr-av.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Serif:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#17120e; --ink2:#1f1812; --ink3:#291f17; --cream:#eadfc6; --warm:#b3a58c; --terra:#d56a4a; --terra2:#e07a58; --gold:#f4c24f;
-  --line:rgba(244,194,79,.28); --line2:rgba(234,223,198,.12); --ease:cubic-bezier(.2,.7,.2,1);
-}
+:root{--bg:#0B0B0C;--ink:#F6F5F3;--sub:#A9A49C;--txt:#cfc9c0;--ac:#F7A04A;--ac2:#FFD08A;--ac3:#E5781B;--card:#141414;--card2:#101011;--line:#262421;--icbg:rgba(247,160,74,.12);--grad:linear-gradient(100deg,#FFD08A,#F7A04A 45%,#E5781B);--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
-body{background:var(--ink);color:var(--cream);font:400 17px/1.55 "Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;background:var(--bg);scroll-behavior:smooth;scroll-padding-top:16px}
+body{min-height:100vh;color:var(--ink);font:400 16px/1.55 'IBM Plex Sans',system-ui,sans-serif;background:radial-gradient(80% 520px at 50% 0,#2a1a0c 0,transparent 72%),var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
 a{color:inherit}
-.cx{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
-h1,h2,h3{font-weight:800;line-height:1.04;letter-spacing:-.01em;text-wrap:balance}
-.kicker{display:inline-block;font:800 12px/1 "Archivo";font-stretch:112%;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-.h2{font-size:clamp(30px,7.4vw,52px);font-stretch:108%;text-transform:uppercase;margin-bottom:12px}
-.sub{color:var(--warm);max-width:60ch;font-size:clamp(16px,4.2vw,19px)}
-section{padding:68px 0}
-em{font-style:normal;color:var(--gold)}
-
-/* botoes: pilula terracota com borda dourada, como o CTA do reel */
-.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;border:2px solid var(--gold);background:var(--terra);color:#fff7ea;font:800 15px/1.15 "Archivo";font-stretch:104%;letter-spacing:.02em;text-align:center;text-transform:uppercase;text-decoration:none;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s var(--ease),background .2s,box-shadow .25s}
-.bt:hover{background:var(--terra2);transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.55)}
-.bt:active{transform:translateY(0) scale(.98)}
-.bt.vaz{background:transparent;color:var(--gold)}
-.bt.vaz:hover{background:rgba(244,194,79,.1)}
-.bt:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.bt[disabled]{opacity:.6;cursor:wait}
-
-/* barra */
-.barra{position:fixed;inset:0 0 auto 0;z-index:30;background:rgba(23,18,14,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
-.barra .cx{display:flex;align-items:center;gap:12px;height:60px}
-.barra .eu{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
-.barra .eu img{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);image-rendering:pixelated}
-.barra .eu b{font-weight:800;font-size:15px;white-space:nowrap}
-.barra .eu span{display:none;color:var(--warm);font-size:13px}
-.barra nav{margin-left:auto;display:flex;align-items:center;gap:6px}
-.barra nav a{font:700 13px/1 "Archivo";letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--cream);padding:10px 12px;border-radius:999px}
-.barra nav a.jga{border:1.5px solid var(--gold);color:var(--gold)}
-.barra nav a.lk{display:none}
-.barra nav a.esp{color:var(--gold)}
-.barra nav a.esp .mais{display:none}
-@media(max-width:480px){.barra nav{gap:0}.barra nav a{padding:10px 7px;white-space:nowrap;font-size:11.5px}.barra .eu b{font-size:14px}.barra .cx{gap:6px}.barra nav a.esp{margin-left:10px}}
-@media(min-width:481px){.barra nav a.esp .mais{display:inline}}
-
-/* hero */
-.hero{padding:96px 0 40px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-20% -30% auto -30%;height:80%;background:radial-gradient(closest-side,rgba(213,106,74,.22),transparent 70%);pointer-events:none}
-.hero .cx{position:relative;display:grid;gap:30px}
-.hero h1{font-size:clamp(38px,11.2vw,66px);font-stretch:106%;text-transform:uppercase;line-height:.98}
-.hero h1 .w{display:inline-block;opacity:0;transform:scale(1.06) translateY(10px)}
-.js-ok .hero h1 .w{animation:pop .55s var(--ease) forwards;animation-delay:calc(var(--i)*70ms + 150ms)}
-.hero .lead{margin-top:18px;font-size:clamp(17px,4.4vw,21px);color:var(--cream);max-width:40ch;opacity:.92}
-.hero .acoes{display:flex;flex-direction:column;gap:12px;margin-top:26px}
-.hero .peq{margin-top:14px;color:var(--warm);font-size:14px}
-@keyframes pop{to{opacity:1;transform:none}}
-.moldura{position:relative;border-radius:26px;overflow:hidden;border:1.5px solid rgba(244,194,79,.55);box-shadow:0 18px 50px rgba(0,0,0,.6);background:#000;aspect-ratio:1000/606}
-.moldura img{width:100%;height:100%;object-fit:cover;transform:scale(1.07);transition:transform 6s var(--ease)}
-.moldura.v img{transform:scale(1)}
-.moldura::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.38) 100%)}
-.hero .moldura{aspect-ratio:1000/606}
-
-/* numeros */
-.nums{padding:44px 0;background:var(--ink2);border-block:1px solid var(--line2)}
-.nums .tit{font:800 13px/1.5 "Archivo";font-stretch:112%;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-bottom:22px}
-.nums ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:22px 16px}
-.nums li strong{display:block;font:900 clamp(40px,12vw,64px)/1 "Archivo";font-stretch:100%;color:var(--gold);font-variant-numeric:tabular-nums}
-.nums li span{display:block;margin-top:6px;color:var(--cream);font-size:15px;line-height:1.3}
-.nums .fim{margin-top:24px;color:var(--warm);font-size:15px}
-
-/* como funciona */
-.passos{display:grid;gap:18px;margin-top:34px}
-.passo{background:var(--ink2);border:1px solid var(--line2);border-radius:24px;overflow:hidden}
-.passo .txt{padding:22px 22px 24px}
-.passo .n{font:900 13px/1 "Archivo";font-stretch:112%;letter-spacing:.14em;color:var(--terra2)}
-.passo h3{font-size:clamp(22px,6vw,28px);font-stretch:106%;text-transform:uppercase;margin:8px 0 8px}
-.passo p{color:var(--warm);font-size:16px}
-.passo .moldura{border-radius:0;border:0;border-bottom:1px solid var(--line);box-shadow:none;aspect-ratio:1000/606}
-.codigo{margin:16px 0 0;padding:16px;border-radius:16px;background:#0f0b08;border:1px solid var(--line);font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--cream);overflow-x:auto;white-space:pre}
-.codigo b{color:var(--gold);font-weight:600}
-.regra{margin-top:18px;padding:24px;border-radius:24px;border:1.5px solid var(--line);background:linear-gradient(180deg,rgba(213,106,74,.14),rgba(213,106,74,.04))}
-.regra h3{font-size:clamp(22px,6vw,30px);font-stretch:106%;text-transform:uppercase}
-.regra p{margin-top:8px;color:var(--cream)}
-
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.cx{width:100%;max-width:1120px;margin:0 auto;padding:0 18px}
+.prata{background:linear-gradient(180deg,#fff 0,#d9d6d0 55%,#9c978f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mono{font-family:'IBM Plex Mono',monospace}
+section{padding:56px 0}
+.h2{font-weight:300;font-size:clamp(32px,8.6vw,52px);line-height:1.04;letter-spacing:-1.4px;text-wrap:balance}
+.h2 em{display:block;font-family:'IBM Plex Serif',serif;font-style:italic;font-weight:500;color:var(--ac);letter-spacing:-1px}
+.sub{color:var(--txt);font-size:16px;max-width:58ch;margin-top:14px}
+/* topo */
+.barra{display:flex;align-items:center;gap:12px;padding:max(18px,env(safe-area-inset-top)) 0 0}
+.av{position:relative;width:56px;height:56px;flex:none}
+.av:before{content:"";position:absolute;inset:-3px;border-radius:50%;background:var(--grad);box-shadow:0 0 30px rgba(247,160,74,.35)}
+.av img{position:relative;width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--bg)}
+.quem{flex:1;min-width:0;line-height:1.2}
+.quem b{display:block;font-weight:600;font-size:16px;letter-spacing:-.3px;white-space:nowrap}
+.quem span{font:500 12.5px 'IBM Plex Mono',monospace;color:var(--sub)}
+.redes{display:flex;gap:6px}
+.redes a{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ac);transition:border-color .2s}
+.redes a:hover{border-color:var(--ac)}
+.redes svg{width:20px;height:20px}
+.hero{padding-top:34px;padding-bottom:8px}
+.hero h1{font-weight:300;font-size:clamp(40px,11.4vw,58px);line-height:1;letter-spacing:-2px;text-wrap:balance}
+.hero h1 em{display:block;font-family:'IBM Plex Serif',serif;font-style:italic;font-weight:500;color:var(--ac);letter-spacing:-1.4px;margin-top:4px}
+.hero .sub{font-size:16.5px}
+.atalhos{display:flex;flex-direction:column;gap:11px;margin-top:26px}
+/* botao de link (mesmo da pagina de links) */
+.lk{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:14px 16px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;transition:transform .22s cubic-bezier(.2,.8,.2,1),border-color .22s ease}
+.lk:hover{transform:translateY(-3px);border-color:var(--ac)}
+.lk:active{transform:scale(.97);transition-duration:.08s}
+.ic2{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--icbg);color:var(--ac)}
+.ic2 svg{width:24px;height:24px}
+.lk .tx{flex:1;min-width:0}
+.lk .tt{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.lk .ds{display:block;font-size:13px;color:var(--sub);margin-top:2px}
+.ar{width:20px;height:20px;flex:none;opacity:.7;transition:transform .2s ease}
+.lk:hover .ar{transform:translate(3px,-3px);opacity:1}
+.lk:hover .ar.baixo{transform:translateY(3px)}
+.lk.quente{border-color:rgba(247,160,74,.45);background:linear-gradient(120deg,#20150a,#141414 70%)}
+/* botoes */
+.btn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:52px;padding:14px 18px;border:0;border-radius:14px;font:700 16px/1.2 'IBM Plex Sans',sans-serif;text-decoration:none;cursor:pointer;background:var(--grad);color:#1a0d00;transition:transform .2s var(--ease),filter .2s}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn.sec{background:#1c1c1c;border:1px solid #333;color:var(--ink);min-height:44px;font-size:14.5px;width:auto}
+.btn svg{width:19px;height:19px}
+.rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:scale(1);opacity:0}}
 /* materiais */
-.mat{background:linear-gradient(180deg,var(--ink) 0,var(--ink3) 100%);border-top:1px solid var(--line2)}
-.caixas{display:grid;gap:16px;margin-top:30px}
-.caixa{background:var(--ink2);border:1px solid var(--line2);border-radius:24px;padding:20px;transition:border-color .3s}
-.caixa.aberta{border-color:var(--line)}
+.mat{border-top:1px solid var(--line)}
+.caixas{display:grid;gap:14px;margin-top:28px}
+.caixa{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;transition:border-color .3s}
+.caixa.aberta{border-color:rgba(247,160,74,.45)}
 .cabeca{display:flex;gap:14px;align-items:flex-start}
-.ic{flex:none;width:46px;height:46px;border-radius:14px;border:1.5px solid var(--line);background:rgba(244,194,79,.08) center/22px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4c24f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 8 0v4'/%3E%3C/svg%3E")}
-.caixa.aberta .ic{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f4c24f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 7.5-2'/%3E%3C/svg%3E")}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--icbg) center/22px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F7A04A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 8 0v4'/%3E%3C/svg%3E")}
+.caixa.aberta .ic{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F7A04A' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 0 1 7.5-2'/%3E%3C/svg%3E")}
 .caixa.aberta .ic.abre{animation:pop .5s var(--ease)}
-.cabeca .de{font:800 11px/1 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.cabeca h3{font-size:clamp(19px,5.2vw,24px);font-stretch:102%;line-height:1.12}
-.caixa .resumo{margin:14px 0 16px;color:var(--warm);font-size:16px}
-.caixa .abrir{width:100%}
-.dentro{margin-top:16px;border-top:1px solid var(--line2);padding-top:14px;animation:entra .5s var(--ease)}
-.dentro>p{color:var(--warm);font-size:15px;margin-bottom:12px}
-@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-details{border:1px solid var(--line2);border-radius:14px;margin-top:8px;background:rgba(0,0,0,.18)}
-summary{cursor:pointer;list-style:none;padding:14px 44px 14px 16px;font-weight:700;font-size:16px;position:relative}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.15)}100%{transform:scale(1)}}
+.de{font-size:13px;color:var(--sub);margin-bottom:4px}
+.de b{color:var(--ac2);font-weight:600}
+.caixa h3{font-weight:600;font-size:19px;line-height:1.25;letter-spacing:-.3px}
+.caixa .resumo{margin:12px 0 14px;color:var(--txt);font-size:15px}
+.dentro{margin-top:14px;border-top:1px solid var(--line);padding-top:14px;animation:entra .5s var(--ease)}
+@keyframes entra{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dentro>p{color:var(--txt);font-size:15px;margin-bottom:12px}
+details{border:1px solid var(--line);border-radius:14px;background:var(--card2);margin-top:8px}
+summary{cursor:pointer;list-style:none;padding:13px 44px 13px 14px;font-weight:600;font-size:15px;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:22px;font-weight:500;transition:transform .25s}
-details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-details>div{padding:0 16px 16px;font-size:15.5px}
-details p{margin-top:10px;color:var(--cream)}
-details a{color:var(--gold);word-break:break-word}
-code{font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#0f0b08;border:1px solid var(--line2);border-radius:8px;padding:2px 6px;word-break:break-word;color:var(--cream)}
-p>code:only-child{display:block;padding:12px;white-space:pre-wrap}
+summary:after{content:"";position:absolute;right:16px;top:50%;width:9px;height:9px;border-right:2px solid var(--ac);border-bottom:2px solid var(--ac);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+details[open] summary:after{transform:translateY(-30%) rotate(-135deg)}
+details>div{padding:0 14px 14px;font-size:14.5px;color:var(--txt)}
+details>div p+p{margin-top:10px}
+details a{color:var(--ac2);word-break:break-word}
+code{font:500 13px/1.6 'IBM Plex Mono',monospace;color:#F6E7D2;background:#1b1712;border:1px solid #2e261d;border-radius:8px;padding:1px 6px;word-break:break-word}
+details p>code:only-child{display:block;padding:12px;white-space:pre-wrap}
 .aviso{margin:10px 0;color:#ff9a7e;font-size:14px}
-#form-lead{margin-top:16px;padding:20px;border-radius:20px;background:var(--ink3);border:1.5px solid var(--line);display:grid;gap:14px}
-#form-lead>b{font:800 18px/1.2 "Archivo";font-stretch:106%;text-transform:uppercase}
-.campo{display:grid;gap:6px;font-weight:600;font-size:14px;color:var(--warm)}
-.campo input{font:400 17px "Archivo";min-height:50px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line2);background:#0f0b08;color:var(--cream)}
-.campo input:focus{border-color:var(--gold)}
+#form-lead{margin-top:14px;padding:18px;border-radius:18px;background:#1a130b;border:1px solid rgba(247,160,74,.45);display:grid;gap:14px}
+#form-lead>b{font-weight:600;font-size:18px;letter-spacing:-.3px}
+.campo{display:grid;gap:6px;font-weight:500;font-size:14px;color:var(--txt)}
+.campo input{font:400 17px 'IBM Plex Sans',sans-serif;min-height:50px;padding:0 14px;border-radius:12px;border:1px solid #3a342c;background:#0f0f10;color:var(--ink)}
+.campo input:focus{border-color:var(--ac);outline:none;box-shadow:0 0 0 3px rgba(247,160,74,.25)}
 .oculto{position:absolute;left:-9999px;opacity:0}
-.aceite{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--warm);line-height:1.45}
-.aceite input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:var(--terra)}
-.aceite a{color:var(--gold)}
-#msg-erro{color:#ff9a7e;font-size:14px;min-height:0}
-.nota{color:var(--warm);font-size:13px}
-
-/* lista de espera */
-.espera{background:var(--ink2);border-block:1px solid var(--line2);position:relative;overflow:hidden}
-.espera::before{content:"";position:absolute;inset:-30% -20% auto auto;width:70%;height:90%;background:radial-gradient(closest-side,rgba(244,194,79,.14),transparent 70%);pointer-events:none}
-.espera .cx{position:relative;display:grid;gap:28px}
-.espera ul{list-style:none;display:grid;gap:12px;margin-top:22px}
-.espera li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--cream)}
-.espera li::before{content:"";flex:none;width:12px;height:12px;margin-top:7px;border-radius:3px;background:var(--gold);box-shadow:0 0 0 3px rgba(244,194,79,.2)}
-.espera .peq{margin-top:18px;color:var(--warm);font-size:14px}
-#form-espera{padding:22px 20px;border-radius:24px;background:var(--ink3);border:1.5px solid rgba(244,194,79,.55);display:grid;gap:14px}
-#form-espera>b{font:800 18px/1.2 "Archivo";font-stretch:106%;text-transform:uppercase}
-#form-espera fieldset{border:0;display:grid;gap:8px}
-#form-espera legend{font-weight:600;font-size:14px;color:var(--warm);margin-bottom:6px}
-.opc{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line2);background:#0f0b08;font-weight:600;font-size:15.5px;cursor:pointer;transition:border-color .2s,background .2s}
-.opc:hover{border-color:var(--line)}
-.opc input{width:20px;height:20px;accent-color:var(--terra);flex:none}
-.opc:has(input:checked){border-color:var(--gold);background:rgba(244,194,79,.08)}
-.opc:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
-#msg-espera{color:#ff9a7e;font-size:14px}
-.ok-espera{display:none;padding:26px 22px;border-radius:24px;border:1.5px solid var(--gold);background:var(--ink3)}
-.ok-espera h3{font-size:26px;text-transform:uppercase;font-stretch:106%;color:var(--gold);margin-bottom:10px}
-.ok-espera p{color:var(--cream)}
-.espera.enviado #form-espera{display:none}
-.espera.enviado .ok-espera{display:block}
-@media(min-width:860px){.espera .cx{grid-template-columns:1.05fr .95fr;gap:56px;align-items:start}}
-
-/* sobre */
-.sobre .cx{display:grid;gap:22px}
-.sobre .foto{width:96px;height:96px;border-radius:24px;border:1.5px solid var(--line);image-rendering:pixelated}
-.sobre p{color:var(--cream);max-width:58ch;margin-top:12px}
-
-/* contratar */
-.contratar{background:var(--ink2);border-block:1px solid var(--line2)}
-.cartao{position:relative;overflow:hidden;border-radius:28px;border:1.5px solid rgba(244,194,79,.55);padding:30px 22px;background:radial-gradient(120% 90% at 100% 0,rgba(213,106,74,.28),transparent 60%),var(--ink)}
-.cartao .h2{margin-bottom:14px}
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 26px}
-.chips li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--cream)}
-.cartao .acoes{display:flex;flex-direction:column;gap:12px}
-.cartao .peq{margin-top:16px;color:var(--warm);font-size:14px}
-
-footer{padding:40px 0 56px;color:var(--warm);font-size:14px}
-footer .cx{display:grid;gap:10px}
-footer a{color:var(--cream);text-decoration-color:var(--line)}
-footer .marca{font:800 15px "Archivo";color:var(--cream)}
-
-/* reveal ao rolar */
-.js-ok .rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0ms)}
+.aceite{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--txt);line-height:1.45}
+.aceite input{flex:none;width:22px;height:22px;margin-top:1px;accent-color:var(--ac3)}
+.aceite a{color:var(--ac2)}
+#msg-erro{color:#ff9a7e;font-size:14px}
+#msg-erro:empty{display:none}
+.nota{color:var(--sub);font-size:13px}
+/* JGA: o momento forte da pagina */
+.jga{padding:30px 0 40px}
+.moldura-jga{position:relative;border-radius:28px;padding:2px;isolation:isolate;overflow:hidden}
+.moldura-jga:before{content:"";position:absolute;inset:-70%;z-index:-1;background:conic-gradient(from 0deg,transparent 0 50%,#FFD08A 66%,#F7A04A 76%,#E5781B 84%,transparent 94%);animation:gira 5s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.jga-in{position:relative;overflow:hidden;border-radius:26px;padding:26px 20px 22px;background:radial-gradient(90% 60% at 100% 0,rgba(247,160,74,.22),transparent 70%),linear-gradient(165deg,#1d130a,#0f0f10 62%)}
+.jga-in:after{content:"JGA";position:absolute;right:-14px;bottom:-40px;font:700 150px/1 'IBM Plex Sans',sans-serif;letter-spacing:-8px;color:transparent;-webkit-text-stroke:1px rgba(247,160,74,.16);pointer-events:none}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:19px;letter-spacing:.5px}
+.marca svg{width:34px;height:34px}
+.marca small{font:500 12.5px 'IBM Plex Mono',monospace;color:var(--sub);letter-spacing:0;font-weight:500}
+.jga h2{font-weight:300;font-size:clamp(36px,10vw,64px);line-height:1;letter-spacing:-2px;margin:20px 0 0;text-wrap:balance}
+.jga h2 em{display:block;font-family:'IBM Plex Serif',serif;font-style:italic;font-weight:500;color:var(--ac);letter-spacing:-1.4px;margin-top:4px}
+.jga .sub{position:relative;z-index:1}
+.serv{position:relative;z-index:1;list-style:none;display:grid;gap:10px;margin:24px 0}
+.serv li{display:flex;gap:14px;align-items:flex-start;padding:14px;border-radius:16px;background:rgba(11,11,12,.55);border:1px solid rgba(247,160,74,.18)}
+.si{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--grad);color:#1a0d00}
+.si svg{width:24px;height:24px}
+.serv b{display:block;font-weight:600;font-size:18px;letter-spacing:-.3px;line-height:1.2}
+.serv li span span{display:block;font-size:14px;color:var(--txt);margin-top:3px;line-height:1.45}
+.acoes{position:relative;z-index:1;display:grid;gap:10px}
+.acoes .btn{min-height:58px;font-size:17.5px;animation:pulso 2.6s ease-in-out infinite}
+.acoes .btn.sec{animation:none;min-height:50px;width:100%;font-size:15.5px;white-space:nowrap}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(229,120,27,.55)}50%{box-shadow:0 0 0 12px transparent}}
+.jga .nota{position:relative;z-index:1;margin-top:12px;text-align:center}
+/* youtube */
+.yt{border-top:1px solid var(--line)}
+.aviso-yt{margin-top:18px;padding:13px 16px;border-radius:14px;border:1px solid var(--line);color:var(--sub);font-size:14px;background:var(--card2);max-width:70ch}
+.dicas{list-style:none;display:grid;gap:12px;margin-top:28px;counter-reset:d}
+.dicas li{position:relative;padding:4px 0 4px 18px;border-left:2px solid var(--ac)}
+.dicas h3{font-weight:600;font-size:18px;letter-spacing:-.3px;line-height:1.25}
+.dicas p{color:var(--txt);font-size:15px;margin-top:6px;max-width:62ch}
+.prompts{margin-top:36px}
+.prompts h3{font-weight:600;font-size:22px;letter-spacing:-.4px}
+.prompts>p{color:var(--txt);font-size:15px;margin:6px 0 6px}
+.prompts .yt-copiar{margin-top:12px}
+/* pdf pago */
+.pdf{margin-top:44px;border-radius:24px;padding:2px;background:linear-gradient(140deg,#FFD08A,#F7A04A 35%,#3a2612 70%,#262421)}
+.pdf-in{border-radius:22px;background:#121212;padding:22px 18px}
+.k{display:inline-block;font:600 12px 'IBM Plex Mono',monospace;color:#1a0d00;background:var(--grad);padding:4px 10px;border-radius:999px}
+.pdf h3{font-weight:300;font-size:clamp(28px,7.6vw,40px);line-height:1.05;letter-spacing:-1.2px;margin:14px 0 0;text-wrap:balance}
+.pdf h3 em{font-family:'IBM Plex Serif',serif;font-style:italic;font-weight:500;color:var(--ac)}
+.cols{display:grid;gap:18px;margin:22px 0}
+.cols h4{font-weight:600;font-size:15px;color:var(--ac2);margin-bottom:8px}
+.cols ul{list-style:none;display:grid;gap:8px}
+.cols li{display:flex;gap:9px;align-items:flex-start;font-size:14.5px;line-height:1.45;color:var(--txt)}
+.cols li svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--ac)}
+.compra{display:grid;gap:14px;align-items:center;padding:18px;border-radius:18px;background:#0d0d0e;border:1px solid var(--line)}
+.preco{font-weight:600;font-size:44px;letter-spacing:-1.5px;line-height:1}
+.preco small{display:block;font:500 12.5px 'IBM Plex Mono',monospace;color:var(--sub);letter-spacing:0;margin-bottom:6px}
+.compra p{color:var(--sub);font-size:13.5px}
+/* rodape */
+footer{border-top:1px solid var(--line);padding:34px 0 calc(40px + env(safe-area-inset-bottom));color:var(--sub);font-size:13.5px}
+.rod{display:grid;gap:18px}
+.rod .barra{padding:0}
+.rod nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+.rod nav a{color:var(--txt)}
+/* revelar ao rolar (classe v vem do pagina.js) */
+.js-ok .rv{opacity:0;transform:translateY(22px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0ms)}
 .js-ok .rv.v{opacity:1;transform:none}
-
 @media (min-width:760px){
-  body{font-size:18px}
-  .barra .eu span{display:block}
-  .barra nav a.lk{display:block}
-  section{padding:96px 0}
-  .hero{padding:130px 0 70px}
-  .hero .cx{grid-template-columns:.9fr 1.1fr;align-items:center;gap:48px}
-  .hero .acoes{flex-direction:row;flex-wrap:wrap}
-  .nums ul{grid-template-columns:repeat(4,1fr)}
-  .passos{grid-template-columns:1fr 1fr}
-  .passo.largo{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
-  .passo.largo .moldura{border-bottom:0;border-left:1px solid var(--line);aspect-ratio:auto;min-height:100%;order:2}
-  .caixas{grid-template-columns:1fr 1fr;align-items:start}
-  .sobre .cx{grid-template-columns:auto 1fr;gap:34px;align-items:start}
-  .cartao{padding:52px 48px}
-  .cartao .acoes{flex-direction:row;flex-wrap:wrap}
+ .cx{padding:0 32px}
+ section{padding:80px 0}
+ .caixas{grid-template-columns:1fr 1fr;align-items:start}
+ .dicas{grid-template-columns:1fr 1fr;gap:22px 40px}
+ .cols{grid-template-columns:repeat(3,1fr);gap:28px}
+ .compra{grid-template-columns:auto 1fr auto;gap:28px;padding:22px 26px}
+ .compra .btn{width:auto;padding:14px 26px}
+ .pdf-in{padding:36px 36px 30px}
+ .serv{grid-template-columns:1fr 1fr}
+ .acoes{grid-template-columns:1fr auto}
+ .acoes .btn.sec{width:auto;padding:14px 22px}
+ .rod{grid-template-columns:1fr auto;align-items:center}
 }
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js-ok .rv,.hero h1 .w{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
-  .moldura img{transform:none;transition:none}
-  .dentro{animation:none}
+@media (min-width:1000px){
+ .hero{display:grid;grid-template-columns:minmax(0,1fr) 420px;gap:64px;align-items:end;padding-top:64px;padding-bottom:16px}
+ .hero h1{font-size:66px;letter-spacing:-2.6px}
+ .hero .sub{font-size:18px}
+ .atalhos{margin-top:0}
+ .jga-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px 56px;padding:48px 48px 44px}
+ .jga-in .marca,.jga-in h2,.jga-in .sub{grid-column:1}
+ .jga-in .serv{grid-column:2;grid-row:1 / span 4;grid-template-columns:1fr;margin:0;align-self:center}
+ .jga-in .acoes{grid-column:1;align-self:end}
+ .jga-in .nota{grid-column:1;text-align:left;margin-top:0}
+ .jga h2{font-size:64px}
+ .jga-in:after{font-size:220px;bottom:-62px;right:-18px}
 }
-</style>
-<style>
-/* v2: pagina de servicos */
-.nums ul{grid-template-columns:repeat(3,1fr)}
-.nums li strong{font-size:clamp(34px,10vw,60px)}
-.nums li span{font-size:14px}
-.sub+.grupo,.grupo+.grupo{margin-top:34px}
-.grupo>h3{font:800 13px/1.3 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:34px 0 4px}
-.grupo>p{color:var(--warm);font-size:15px;margin-bottom:14px}
-.servs{display:grid;gap:12px}
-.serv{background:var(--ink2);border:1px solid var(--line2);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:8px;transition:border-color .3s,transform .3s var(--ease)}
-.serv:hover{border-color:var(--line);transform:translateY(-3px)}
-.serv h4{font:800 20px/1.15 "Archivo";font-stretch:104%}
-.serv p{color:var(--cream);font-size:15.5px}
-.serv .pra{color:var(--warm);font-size:14.5px}
-.serv .pra b{color:var(--gold);font-weight:700}
-.serv a{margin-top:auto;padding-top:6px;color:var(--gold);font-weight:700;font-size:14.5px;text-decoration:none}
-.serv a:hover{text-decoration:underline}
-.trabs{display:grid;gap:16px;margin-top:30px}
-.trab{background:var(--ink2);border:1px solid var(--line2);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.trab .moldura{border-radius:0;border:0;border-bottom:1px solid var(--line);box-shadow:none;aspect-ratio:3/2}
-.trab .moldura::after{display:none}
-.trab .tx{padding:18px 20px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
-.tag{font:800 11px/1 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--terra2)}
-.trab h4{font:800 19px/1.2 "Archivo"}
-.trab p{color:var(--warm);font-size:15px}
-.trab a.ver{margin-top:auto;padding-top:8px;color:var(--gold);font-weight:700;font-size:14.5px;text-decoration:none}
-.sub2{font:800 13px/1.3 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:44px 0 6px}
-.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.reel{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1.5px solid var(--line);background:#000;padding:0;cursor:pointer;display:block}
-.reel img,.reel video{width:100%;height:100%;object-fit:cover;display:block}
-.reel .pl{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.45))}
-.reel .pl i{width:46px;height:46px;border-radius:50%;background:rgba(23,18,14,.78);border:1.5px solid var(--gold);display:grid;place-items:center}
-.reel .pl i::before{content:"";margin-left:3px;border-left:13px solid var(--gold);border-block:8px solid transparent}
-.dem{margin-top:44px;display:grid;gap:18px;padding:22px;border-radius:26px;border:1.5px solid var(--line);background:linear-gradient(180deg,rgba(213,106,74,.12),rgba(213,106,74,.03))}
-.dem h3{font-size:clamp(22px,6vw,30px);font-stretch:106%;text-transform:uppercase}
-.dem p{color:var(--cream);margin-top:8px;font-size:16px}
-.dem .bt{margin-top:16px}
-.como{display:grid;gap:12px;margin-top:30px;counter-reset:p}
-.etapa{display:flex;gap:16px;background:var(--ink2);border:1px solid var(--line2);border-radius:20px;padding:20px}
-.etapa::before{counter-increment:p;content:counter(p);flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:900 18px "Archivo"}
-.etapa h4{font:800 19px/1.2 "Archivo"}
-.etapa p{color:var(--warm);font-size:15.5px;margin-top:4px}
-.garantias{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.garantias span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:600}
-.contratar{background:var(--ink2);border-block:1px solid var(--line2)}
-.sec-alt{background:var(--ink)}
-@media (min-width:760px){
-  .servs{grid-template-columns:repeat(3,1fr)}
-  .servs.q{grid-template-columns:repeat(2,1fr)}
-  .trabs{grid-template-columns:repeat(3,1fr)}
-  .reels{grid-template-columns:repeat(6,1fr)}
-  .dem{grid-template-columns:1.1fr .9fr;align-items:center;padding:34px;gap:34px}
-  .como{grid-template-columns:1fr 1fr}
-}
-.barra nav a.lk{display:none}
-@media (min-width:900px){.barra nav a.lk{display:block}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-
-<header class="barra">
-  <div class="cx">
-    <a class="eu" href="#topo"><img src="assets/joao.jpg" alt="" width="36" height="36"><b>João Gabriel</b><span>JGA Serviços de IA</span></a>
-    <nav aria-label="Principal">
-      <a class="lk" href="#servicos">Serviços</a>
-      <a class="lk" href="#trabalhos">Trabalhos</a>
-      <a class="lk" href="#materiais">Materiais grátis</a>
-      <a class="lk" href="#renda-youtube">YouTube com IA</a>
-      <a class="esp" href="#lista-espera">Lista<span class="mais"> de espera</span></a>
-      <a class="en" style="font-size:12px;color:var(--warm)" href="en/" hreflang="en" lang="en">English</a>
-      <a class="jga" href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Site da JGA</a>
-    </nav>
-  </div>
+<header class="cx">
+ <div class="barra"><div class="av"><img src="assets/jabr-av.webp" alt="" width="56" height="56" fetchpriority="high"></div><div class="quem"><b class="prata">João Agents IA BR</b><span>@gojira.ai.1998</span></div><nav class="redes" aria-label="Redes"><a href="https://www.youtube.com/@joaoagentsiabr" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/gojira.ai.1998/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg></a><a href="https://www.tiktok.com/@gojira.ia_" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3.5v11a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M14 3.5c.4 2.6 2.2 4.3 5 4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></a></nav></div>
 </header>
-
 <main id="topo">
-
-<section class="hero" aria-labelledby="h1">
-  <div class="cx">
-    <div>
-      <span class="kicker rv">João Gabriel · JGA Serviços de IA</span>
-      <h1 id="h1" data-palavras>IA que trabalha pelo seu negócio, do site ao atendimento</h1>
-      <p class="lead rv" style="--d:500ms">Eu crio agentes de IA, automações, sites, vídeos e marketing pra pequenas empresas de todo o Brasil. Você conta o que precisa, a gente entrega pronto.</p>
-      <div class="acoes rv" style="--d:650ms">
-        <a class="bt" href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Quero contratar</a>
-        <a class="bt vaz" href="#materiais">Pegar os materiais grátis</a>
-      </div>
-      <p class="peq rv" style="--d:750ms">Proposta por escrito, sem compromisso, antes de qualquer pagamento.</p>
-    </div>
-    <div class="moldura rv" style="--d:300ms"><img src="assets/t/duo-site.jpg" width="800" height="533" alt="Site institucional criado pela JGA para uma empresa de segurança do trabalho" fetchpriority="high"></div>
-  </div>
-</section>
-
-<section class="nums" aria-label="A JGA em números">
-  <div class="cx">
-    <p class="tit rv">O que a JGA entrega</p>
-    <ul>
-      <li class="rv"><strong data-n="10">10</strong><span>serviços de IA</span></li>
-      <li class="rv" style="--d:80ms"><strong data-n="51">51</strong><span>estilos de vídeo animado</span></li>
-      <li class="rv" style="--d:160ms"><strong data-n="32">32</strong><span>estilos de ilustração</span></li>
-    </ul>
-    <p class="fim rv">Atendimento em todo o Brasil, com conversa direto pelo WhatsApp.</p>
-  </div>
-</section>
-
-<section id="servicos" aria-labelledby="h-serv">
-  <div class="cx">
-    <span class="kicker rv">Serviços</span>
-    <h2 class="h2 rv" id="h-serv">O que eu posso fazer pela sua empresa</h2>
-    <p class="sub rv">Sua empresa precisa aparecer, explicar o que faz e atender rápido. A gente cuida do vídeo, do site e da conversa com o cliente, e você acompanha e aprova.</p>
-
-    <div class="grupo">
-      <h3 class="rv">Agentes e sistemas</h3>
-      <p class="rv">Atendimento e rotina rodando sozinhos, ajustados ao processo da sua empresa.</p>
-      <div class="servs q">
-        <article class="serv rv"><h4>Agente de IA pra WhatsApp</h4><p>Responde, qualifica e agenda pelo WhatsApp da empresa, 24 horas, sem perder cliente por demora.</p><p class="pra"><b>Pra quem:</b> negócio que recebe muita mensagem e perde venda fora do horário.</p><a href="https://gojira1998.github.io/jga-site/servicos/agente-whatsapp.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:70ms"><h4>Agente de IA de conteúdo</h4><p>Gera pauta, texto e arte pros seus canais, na identidade da marca. Você aprova antes de publicar.</p><p class="pra"><b>Pra quem:</b> quem quer o perfil sempre ativo sem depender de alguém lembrar de postar.</p><a href="https://gojira1998.github.io/jga-site/servicos/agente-conteudo.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv"><h4>Agente de IA de áudio</h4><p>Produz locução, podcast e conteúdo em áudio sob demanda, sem estúdio e sem agenda de terceiro.</p><p class="pra"><b>Pra quem:</b> empresa que usa áudio com frequência, como spot, episódio ou locução de vídeo.</p><a href="https://gojira1998.github.io/jga-site/servicos/agente-audio.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:70ms"><h4>Sistemas e software sob medida</h4><p>Automação e sistemas pensados pro processo específico da empresa, não um pacote genérico.</p><p class="pra"><b>Pra quem:</b> quem tem um gargalo, como pedidos espalhados, planilhas ou uma etapa interna manual.</p><a href="https://gojira1998.github.io/jga-site/servicos/sistemas-sob-medida.html" target="_blank" rel="noopener">Saber mais</a></article>
-      </div>
-    </div>
-
-    <div class="grupo">
-      <h3 class="rv">Site, conteúdo e anúncios</h3>
-      <p class="rv">Aparecer no Google, mostrar o que você faz e levar o cliente até o contato.</p>
-      <div class="servs">
-        <article class="serv rv"><h4>Sites e landing pages</h4><p>Site institucional ou página de vendas, do zero ao ar, pra representar a empresa e converter.</p><p class="pra"><b>Pra quem:</b> quem ainda não tem site, ou tem um que não passa confiança nem leva ao contato.</p><a href="https://gojira1998.github.io/jga-site/servicos/sites-e-landing-pages.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:70ms"><h4>Conteúdo e SEO</h4><p>Carrossel, blog e otimização pra buscadores, pra sua marca aparecer de forma constante.</p><p class="pra"><b>Pra quem:</b> quem quer ser encontrado no Google e no feed sem depender de inspiração de última hora.</p><a href="https://gojira1998.github.io/jga-site/servicos/conteudo-e-seo.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:140ms"><h4>Gestão de anúncios</h4><p>Campanhas no Google e no Meta Ads estruturadas, acompanhadas toda semana e ajustadas.</p><p class="pra"><b>Pra quem:</b> quem investe em anúncio e quer parar de queimar verba sem saber o que funciona.</p><a href="https://gojira1998.github.io/jga-site/servicos/gestao-de-anuncios.html" target="_blank" rel="noopener">Saber mais</a></article>
-      </div>
-    </div>
-
-    <div class="grupo">
-      <h3 class="rv">Imagem, vídeo e áudio</h3>
-      <p class="rv">Peças prontas pra publicar, sem equipe de produção e sem estúdio.</p>
-      <div class="servs">
-        <article class="serv rv"><h4>Geração de imagem</h4><p>Artes, banners e criativos no padrão visual da sua marca, sem fotógrafo ou designer pra cada peça.</p><p class="pra"><b>Pra quem:</b> loja ou empresa que precisa de peças em volume pra postar ou testar anúncio.</p><a href="https://gojira1998.github.io/jga-site/servicos/geracao-de-imagem.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:70ms"><h4>Vídeo e motion</h4><p>Vídeos publicitários, conteúdo pra redes e motion graphics, gerados e editados com IA e revisados por gente.</p><p class="pra"><b>Pra quem:</b> quem quer Reels, anúncio em vídeo ou demonstração de produto sem câmera nem edição própria.</p><a href="https://gojira1998.github.io/jga-site/servicos/video-e-motion.html" target="_blank" rel="noopener">Saber mais</a></article>
-        <article class="serv rv" style="--d:140ms"><h4>Áudio e locução</h4><p>Locução, dublagem e trilha sonora geradas por IA, em horas e não em semanas.</p><p class="pra"><b>Pra quem:</b> quem precisa de spot, narração de vídeo ou trilha sem contratar locutor nem estúdio.</p><a href="https://gojira1998.github.io/jga-site/servicos/audio-e-locucao.html" target="_blank" rel="noopener">Saber mais</a></article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="trabalhos" class="sec-alt" aria-labelledby="h-trab" style="border-top:1px solid var(--line2)">
-  <div class="cx">
-    <span class="kicker rv">Trabalhos</span>
-    <h2 class="h2 rv" id="h-trab">Veja o que já foi entregue</h2>
-    <p class="sub rv">Além dos vídeos, a gente faz o site, a página de vendas e o atendimento. Alguns exemplos já no ar.</p>
-
-    <div class="trabs">
-      <article class="trab rv">
-        <a class="moldura" href="https://duosst.com.br/" target="_blank" rel="noopener" aria-label="Ver o site no ar: site de empresa de segurança do trabalho"><img src="assets/t/duo-site.jpg" width="800" height="533" loading="lazy" alt="Tela do site de uma empresa de segurança do trabalho"></a>
-        <div class="tx"><span class="tag">Site institucional</span><h4>Site de empresa de segurança do trabalho</h4><p>Serviços, treinamentos de NR com compra online ou presencial, palestras e botão de WhatsApp em todas as páginas.</p><a class="ver" href="https://duosst.com.br/" target="_blank" rel="noopener">Ver o site no ar</a></div>
-      </article>
-      <article class="trab rv" style="--d:80ms">
-        <a class="moldura" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener" aria-label="Ver a página no ar: página de campanha com venda direta"><img src="assets/t/duo-campanha.jpg" width="800" height="533" loading="lazy" alt="Tela de uma página de campanha com venda direta"></a>
-        <div class="tx"><span class="tag">Landing page</span><h4>Página de campanha com venda direta</h4><p>Uma página só para vender uma palestra em vídeo: a oferta, o preço, a garantia de 7 dias e o botão de compra.</p><a class="ver" href="https://duosst.com.br/outubro-rosa/" target="_blank" rel="noopener">Ver a página no ar</a></div>
-      </article>
-      <article class="trab rv" style="--d:160ms">
-        <div class="moldura"><img src="assets/t/aliment-loja.jpg" width="800" height="533" loading="lazy" alt="Tela de um site e catálogo para loja de produtos naturais"></div>
-        <div class="tx"><span class="tag">Site e catálogo</span><h4>Site e catálogo para loja de produtos naturais</h4><p>Produtos por categoria, blog e atendimento direto pelo WhatsApp, com identidade em tons de verde e bege.</p></div>
-      </article>
-    </div>
-
-    <h3 class="sub2 rv">Vídeos animados feitos pela JGA</h3>
-    <p class="sub rv">Reels de amostra, produzidos com IA e código, em estilos diferentes. Toque num quadro pra assistir.</p>
-    <div class="reels">
-      <button class="reel rv" type="button" data-v="assets/r/reel-01-risograph.mp4" aria-label="Assistir reel de amostra no estilo risograph"><img src="assets/r/reel-01-risograph.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel no estilo risograph"><span class="pl"><i></i></span></button>
-      <button class="reel rv" style="--d:60ms" type="button" data-v="assets/r/reel-02-colagem.mp4" aria-label="Assistir reel de amostra no estilo colagem de papel"><img src="assets/r/reel-02-colagem.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel no estilo colagem de papel"><span class="pl"><i></i></span></button>
-      <button class="reel rv" style="--d:120ms" type="button" data-v="assets/r/reel-03-lowpoly.mp4" aria-label="Assistir reel de amostra no estilo low poly"><img src="assets/r/reel-03-lowpoly.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel no estilo low poly"><span class="pl"><i></i></span></button>
-      <button class="reel rv" type="button" data-v="assets/r/reel-04-tipografia.mp4" aria-label="Assistir reel de amostra com tipografia cinética"><img src="assets/r/reel-04-tipografia.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel com tipografia cinética"><span class="pl"><i></i></span></button>
-      <button class="reel rv" style="--d:60ms" type="button" data-v="assets/r/reel-05-checagem.mp4" aria-label="Assistir reel de amostra de checagem de fatos"><img src="assets/r/reel-05-checagem.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel de checagem de fatos"><span class="pl"><i></i></span></button>
-      <button class="reel rv" style="--d:120ms" type="button" data-v="assets/r/reel-06-camadas.mp4" aria-label="Assistir reel de amostra em camadas"><img src="assets/r/reel-06-camadas.jpg" width="360" height="640" loading="lazy" alt="Quadro de reel em camadas"><span class="pl"><i></i></span></button>
-    </div>
-
-    <div class="dem rv">
-      <div>
-        <span class="kicker">Demonstração ao vivo</span>
-        <h3>Eu uso o que vendo</h3>
-        <p>Tenho um escritório de agentes de IA que toca a minha própria rotina: conteúdo, clientes, revisão e pesquisa, cada agente com uma função. Num dia só ele renderizou 16 minutos de vídeo, conferiu 673 imagens e respondeu 44 comentários.</p>
-        <a class="bt vaz" href="https://www.instagram.com/joaoagents.ia/" target="_blank" rel="noopener">Ver no Instagram</a>
-      </div>
-      <div class="moldura"><img src="assets/g/taverna.jpg" width="1000" height="606" loading="lazy" alt="Escritório em 3D onde o meu time de agentes de IA trabalha, cada um na sua mesa"></div>
-    </div>
-  </div>
-</section>
-
-<section id="como" aria-labelledby="h-como">
-  <div class="cx">
-    <span class="kicker rv">Como contratar</span>
-    <h2 class="h2 rv" id="h-como">Simples, por escrito e sem surpresa</h2>
-    <div class="como">
-      <div class="etapa rv"><div><h4>Você chama no WhatsApp</h4><p>Conta em poucas palavras o que a sua empresa precisa. Eu faço as perguntas que faltam sobre público, prazo e onde o material vai ser usado.</p></div></div>
-      <div class="etapa rv" style="--d:70ms"><div><h4>Você recebe a proposta</h4><p>Escopo, prazo e investimento por escrito, antes de qualquer pagamento. Cada proposta é sob medida, sem pacote fechado.</p></div></div>
-      <div class="etapa rv"><div><h4>Produzimos com IA e revisão humana</h4><p>Cada entrega passa por curadoria humana antes de chegar até você.</p></div></div>
-      <div class="etapa rv" style="--d:70ms"><div><h4>Entrega e ajuste</h4><p>Você recebe pronto pra publicar ou já rodando, com espaço pra ajuste até bater com o que precisa.</p></div></div>
-    </div>
-    <div class="garantias rv">
-      <span>Site e domínio no seu nome</span>
-      <span>Você não precisa entender de tecnologia</span>
-      <span>Atendimento em todo o Brasil</span>
-    </div>
-  </div>
-</section>
-
-<section class="espera" id="lista-espera" aria-labelledby="h-esp">
-  <div class="cx">
-    <div class="rv">
-      <span class="kicker">Lista de espera</span>
-      <h2 class="h2" id="h-esp">Aprenda a criar com IA</h2>
-      <p class="sub">Estou preparando uma mentoria pra quem quer criar com IA do zero. Entre na lista e receba as informações antes de todo mundo.</p>
-      <ul>
-        <li>Animação com IA: do roteiro ao vídeo pronto, sem saber desenhar.</li>
-        <li>Agentes de IA: montar o seu time de agentes pra trabalhar por você.</li>
-        <li>Conteúdo e vídeos: criar com constância, no seu estilo.</li>
-      </ul>
-      <p class="peq">Vagas e data anunciadas primeiro pra lista. Entrar não custa nada e não te obriga a nada.</p>
-    </div>
-    <div class="rv" style="--d:120ms">
-      <form id="form-espera" novalidate>
-        <b>Quero entrar na lista</b>
-        <label class="campo">Seu nome<input name="nome" type="text" autocomplete="name" required></label>
-        <label class="campo">E-mail<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
-        <label class="campo">WhatsApp com DDD (opcional)<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="31 99999-9999"></label>
-        <fieldset>
-          <legend>O que você mais quer aprender?</legend>
-          <label class="opc"><input type="radio" name="quer" value="animacao com IA" required>Animação com IA</label>
-          <label class="opc"><input type="radio" name="quer" value="agentes de IA">Agentes de IA</label>
-          <label class="opc"><input type="radio" name="quer" value="conteudo e videos">Conteúdo e vídeos</label>
-          <label class="opc"><input type="radio" name="quer" value="vender produtos digitais">Vender produtos digitais</label>
-        </fieldset>
-        <input class="oculto" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="aceite"><input type="checkbox" name="consentimento" required><span>Aceito receber avisos da JGA sobre a mentoria por e-mail e WhatsApp, e concordo com a <a href="https://gojira1998.github.io/jga-site/privacidade.html" target="_blank" rel="noopener">política de privacidade</a>. Posso sair quando quiser.</span></label>
-        <button class="bt" type="submit">Entrar na lista de espera</button>
-        <p id="msg-espera" role="alert"></p>
-      </form>
-      <div class="ok-espera" id="ok-espera" role="status" tabindex="-1">
-        <h3>Você está na lista</h3>
-        <p>Pronto, seu nome entrou. Quando as vagas e a data saírem, você recebe o aviso primeiro. Enquanto isso, os materiais grátis abaixo já estão liberados.</p>
-        <p style="margin-top:16px"><a class="bt vaz" href="#materiais">Ver os materiais grátis</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="contratar" id="contratar" aria-labelledby="h-ctr">
-  <div class="cx">
-    <div class="cartao rv">
-      <span class="kicker">JGA Serviços de IA</span>
-      <h2 class="h2" id="h-ctr">Quer contratar meus serviços?</h2>
-      <p class="sub">Conte o que a sua empresa precisa e receba uma proposta sem compromisso. Pode começar pelo site da JGA ou direto pelo WhatsApp.</p>
-      <div class="acoes" style="margin-top:24px">
-        <a class="bt" href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Ver o site da JGA</a>
-        <a class="bt vaz" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20do%20%40joaoagents.ia%20e%20quero%20falar%20sobre%20IA%20no%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      </div>
-      <p class="peq">Atendimento em todo o Brasil. A conversa toda acontece pelo WhatsApp.</p>
-    </div>
-  </div>
-</section>
-
-<!-- BONUS RENDA NO YOUTUBE: secao nova. Estilos proprios no <style> abaixo (prefixo .yt-). -->
-<style>
-.yt{background:var(--ink);border-top:1px solid var(--line2)}
-.yt .aviso-yt{margin-top:18px;padding:14px 18px;border-radius:16px;border:1px solid var(--line2);color:var(--warm);font-size:14.5px;background:rgba(0,0,0,.18)}
-.yt-dicas{display:grid;gap:12px;margin-top:30px;counter-reset:d}
-.yt-dica{display:flex;gap:16px;background:var(--ink2);border:1px solid var(--line2);border-radius:20px;padding:20px}
-.yt-dica::before{counter-increment:d;content:counter(d);flex:none;width:40px;height:40px;border-radius:12px;border:1.5px solid var(--gold);color:var(--gold);display:grid;place-items:center;font:900 18px "Archivo"}
-.yt-dica h3{font:800 19px/1.2 "Archivo";font-stretch:102%}
-.yt-dica p{color:var(--warm);font-size:15.5px;margin-top:6px}
-.yt-prompts{margin-top:44px}
-.yt-prompts>h3{font:800 13px/1.3 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
-.yt-prompts>p{color:var(--warm);font-size:15px;margin-bottom:12px}
-.yt-copiar{margin-top:12px;min-height:44px;font-size:13px}
-.yt-pilares{margin-top:48px;display:grid;gap:22px;padding:26px 22px;border-radius:28px;border:1.5px solid rgba(244,194,79,.55);background:radial-gradient(120% 90% at 100% 0,rgba(213,106,74,.26),transparent 60%),var(--ink2)}
-.yt-pilares h3{font-size:clamp(24px,6.4vw,34px);font-stretch:106%;text-transform:uppercase}
-.yt-cols{display:grid;gap:16px}
-.yt-col{background:rgba(0,0,0,.22);border:1px solid var(--line2);border-radius:20px;padding:18px}
-.yt-col h4{font:800 12px/1.2 "Archivo";font-stretch:112%;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
-.yt-col ul{list-style:none;display:grid;gap:9px}
-.yt-col li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;color:var(--cream)}
-.yt-col li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;border-radius:3px;background:var(--gold);box-shadow:0 0 0 3px rgba(244,194,79,.2)}
-.yt-compra{display:grid;gap:14px;align-items:center;padding:20px;border-radius:22px;border:1.5px solid var(--gold);background:var(--ink)}
-.yt-preco{font:900 clamp(40px,11vw,56px)/1 "Archivo";color:var(--gold);font-variant-numeric:tabular-nums}
-.yt-preco small{display:block;margin-bottom:6px;font:700 12px/1 "Archivo";letter-spacing:.14em;text-transform:uppercase;color:var(--warm)}
-.yt-compra .peq{color:var(--warm);font-size:13.5px}
-@media(min-width:760px){.yt-dicas{grid-template-columns:1fr 1fr}.yt-cols{grid-template-columns:repeat(3,1fr)}.yt-compra{grid-template-columns:auto 1fr auto;gap:28px}.yt-pilares{padding:44px 40px}}
-</style>
-<section class="yt" id="renda-youtube" aria-labelledby="h-yt">
-  <div class="cx">
-    <span class="kicker rv">Bônus: YouTube com IA</span>
-    <h2 class="h2 rv" id="h-yt">Como começar no YouTube e criar uma renda extra com IA</h2>
-    <p class="sub rv">Cinco dicas e quatro prompts pra você sair do zero com direção. O passo a passo completo está no PDF, logo depois.</p>
-    <p class="aviso-yt rv">Sem promessa de ganho. Canal que rende exige constância, teste e paciência, e o resultado muda de pessoa pra pessoa.</p>
-
-    <div class="yt-dicas">
-      <div class="yt-dica rv"><div><h3>Escolha o nicho por três filtros</h3><p>Tem gente que assiste, tem anunciante que paga bem naquele assunto e você aguenta produzir cinquenta vídeos sobre ele. Se falhar em um, procure outro.</p></div></div>
-      <div class="yt-dica rv" style="--d:60ms"><div><h3>Procure o canal pequeno com vídeo grande</h3><p>Um canal novo com um vídeo muito acima da média mostra um tema que o público quer. É ali que está a pista, não nos gigantes.</p></div></div>
-      <div class="yt-dica rv" style="--d:120ms"><div><h3>Pense no título antes do roteiro</h3><p>Se você não consegue escrever um título que dá vontade de clicar, a ideia ainda não está pronta. Resolva isso primeiro.</p></div></div>
-      <div class="yt-dica rv" style="--d:180ms"><div><h3>Os primeiros trinta segundos pagam a conta</h3><p>Diga logo o que a pessoa vai ter no fim do vídeo e comece a entregar. Enrolação no começo é a maior causa de gente saindo.</p></div></div>
-      <div class="yt-dica rv" style="--d:240ms"><div><h3>IA ajuda, mas não assina por você</h3><p>Use pra ganhar velocidade, não pra despejar vídeo igual em série. O canal precisa de um ponto de vista e de um jeito próprio de contar.</p></div></div>
-    </div>
-
-    <div class="yt-prompts rv">
-      <h3>Prompts prontos pra copiar</h3>
-      <p>Troque o que está entre colchetes e cole na IA que você usa. Toque num prompt pra abrir.</p>
-      <details open><summary>1. Achar um nicho com os três filtros</summary><div><p><code id="yt-p1">Quero abrir um canal no YouTube em português do Brasil. Meus interesses: [liste 3 a 5]. Tempo por semana: [horas]. Me proponha 8 nichos. Pra cada um, dê uma nota de 1 a 5 em: interesse do público, valor que anunciantes costumam pagar, e facilidade de eu produzir 50 vídeos. Diga o risco de cada nicho e qual você escolheria pra um iniciante, explicando por quê. Se não tiver certeza de algum dado, avise em vez de inventar.</code></p><button class="bt vaz yt-copiar" type="button" data-alvo="yt-p1">Copiar prompt</button></div></details>
-      <details><summary>2. Modelar um canal de sucesso sem copiar</summary><div><p><code id="yt-p2">Vou te colar os títulos e as descrições dos 15 vídeos de maior sucesso de um canal do meu nicho: [cole aqui]. Analise o que eles têm em comum: tipo de promessa, estrutura do título, tema, formato. Não copie nada. Me diga quais padrões se repetem e proponha 10 ideias de vídeo para o meu canal, com ângulo e título meus, que usem esses padrões sem imitar nenhum vídeo existente.</code></p><button class="bt vaz yt-copiar" type="button" data-alvo="yt-p2">Copiar prompt</button></div></details>
-      <details><summary>3. Roteiro com começo, meio e fim</summary><div><p><code id="yt-p3">Escreva o roteiro de um vídeo de [duração] minutos sobre [tema] para [público]. Comece com uma frase que prometa o resultado do vídeo. Divida em partes curtas, cada uma com um exemplo concreto. Use frases curtas, linguagem falada e nenhum termo difícil sem explicar. Termine com um único pedido ao espectador. Marque entre colchetes onde entra imagem ou tela.</code></p><button class="bt vaz yt-copiar" type="button" data-alvo="yt-p3">Copiar prompt</button></div></details>
-      <details><summary>4. Dez títulos pra escolher</summary><div><p><code id="yt-p4">O vídeo é sobre [tema] e a promessa é [o que a pessoa ganha]. Escreva 10 títulos com até 60 caracteres, sem exagero e sem prometer o que o vídeo não entrega. Misture curiosidade, número e resultado. Depois aponte os 3 mais fortes e diga por quê.</code></p><button class="bt vaz yt-copiar" type="button" data-alvo="yt-p4">Copiar prompt</button></div></details>
-    </div>
-
-    <div class="yt-pilares rv" id="pdf-youtube">
-      <div>
-        <span class="kicker">O PDF completo</span>
-        <h3>Do nicho ao canal monetizado, sem pular etapa</h3>
-        <p class="sub" style="margin-top:12px">Tudo o que as dicas acima não cabem em uma página: o método inteiro, escrito pra quem nunca publicou um vídeo.</p>
-      </div>
-      <div class="yt-cols">
-        <div class="yt-col"><h4>O que você ganha</h4><ul><li>Um caminho em ordem, da escolha do nicho à análise das métricas.</li><li>Clareza sobre o que a plataforma exige pra pagar um canal.</li><li>Segurança pra usar IA sem cair em direito autoral ou monetização negada.</li></ul></div>
-        <div class="yt-col"><h4>Pra quem é</h4><ul><li>Quem quer começar um canal e não sabe por onde.</li><li>Quem já postou e não vê o canal andar.</li><li>Quem quer usar IA no processo sem virar canal genérico.</li></ul></div>
-        <div class="yt-col"><h4>O que tem dentro</h4><ul><li>Escolha de nicho e modelagem de canais, passo a passo.</li><li>Roteiro, voz, edição com IA, título, thumbnail e SEO.</li><li>Propriedade intelectual, métricas, requisitos de monetização, rotina e erros comuns.</li></ul></div>
-      </div>
-      <div class="yt-compra">
-        <div class="yt-preco"><small>Pagamento único</small>R$ 14,90</div>
-        <p class="peq">PDF digital, acesso pela Kiwify logo após a compra. Não é promessa de ganho: é um método pra você aplicar e testar.</p>
-        <!-- TROCAR: link da Kiwify -->
-        <a class="bt" href="https://pay.kiwify.com.br/JAmk0LF" target="_blank" rel="noopener">Quero o PDF por R$ 14,90</a>
-      </div>
-    </div>
-  </div>
-</section>
-<script>
-(function(){
-  [].forEach.call(document.querySelectorAll(".yt-copiar"),function(b){
-    b.addEventListener("click",function(){
-      var el=document.getElementById(b.getAttribute("data-alvo")),t=el.textContent;
-      function ok(){var o=b.textContent;b.textContent="Copiado";setTimeout(function(){b.textContent=o},1800)}
-      function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){}}
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,sel)}else{sel()}
-    });
-  });
-})();
-</script>
+<div class="cx hero">
+ <div>
+  <h1 class="rv"><span class="prata">Os bônus do perfil,</span><em>todos num lugar só.</em></h1>
+  <p class="sub rv" style="--d:80ms">Comentou no post pedindo o material? Ele está aqui embaixo. Você deixa o contato uma vez e abre todos.</p>
+ </div>
+ <div class="atalhos">
+  <a class="lk rv quente" href="#materiais"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8l8-4.5L20 8v8l-8 4.5L4 16z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 8l8 4.5L20 8M12 12.5v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="tx"><span class="tt">Materiais grátis</span><span class="ds">Os 4 materiais dos reels</span></span><svg class="ar baixo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="lk rv " href="#renda-youtube"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></span><span class="tx"><span class="tt">Renda extra no YouTube com IA</span><span class="ds">5 dicas e 4 prompts prontos</span></span><svg class="ar baixo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="lk rv " href="#pdf-youtube"><span class="ic2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 3.5v4h4M9 13h6M9 16.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span class="tx"><span class="tt">PDF do nicho ao canal monetizado</span><span class="ds">O método completo por R$ 14,90</span></span><svg class="ar baixo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+ </div>
+</div>
 
 <section class="mat" id="materiais" aria-labelledby="h-mat">
-  <span id="lutadores" aria-hidden="true"></span>
   <div class="cx">
-    <span class="kicker rv">Material grátis</span>
-    <h2 class="h2 rv" id="h-mat">Os materiais dos reels</h2>
-    <p class="sub rv">Cada reel deixa um material aqui. Você deixa o contato uma vez só, e os próximos abrem com um toque.</p>
+    <h2 class="h2 rv" id="h-mat"><span class="prata">Materiais grátis</span><em>dos reels.</em></h2>
+    <p class="sub rv">Cada reel deixa um material aqui. Toque em abrir, deixe o contato uma vez só e os próximos abrem com um toque.</p>
 
     <div class="caixas">
-      <!-- MATERIAL NOVO: copie um <article class="caixa" data-slug="..."> inteiro, cole ACIMA do primeiro e troque o data-slug (a-nome-do-material), a linha "de", o título, o resumo e o conteúdo da div "dentro". -->
 <article class="caixa" data-slug="a-guilda" id="kit-guilda">
         <div class="cabeca">
           <span class="ic" aria-hidden="true"></span>
-          <div><p class="de">Palavras AGENTE e GUILDA</p><h3>Kit da Guilda: 3 skills e 6 prompts pra quem está começando</h3></div>
+          <div><p class="de">Quem comentou <b>agente</b> ou <b>guilda</b></p><h3>Kit da Guilda: 3 skills e 6 prompts pra quem está começando</h3></div>
         </div>
         <p class="resumo">Três skills pra começar o seu time de agentes e seis prompts pra colar no Claude Code, cada um com o primeiro passo.</p>
-        <button class="bt abrir" type="button">Abrir este material</button>
+        <button class="btn abrir" type="button">Abrir este material</button>
         <div class="dentro" hidden>
           <p>Comece por uma skill e um prompt. Confira sempre o repositório oficial antes de instalar.</p>
           <details open><summary>Skill 1: find-skills</summary><div><p>Você descreve o que quer fazer e ela procura, no ecossistema aberto de skills, uma que já resolva. Evita você montar do zero o que já existe.</p><p>Link oficial: <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener">github.com/vercel-labs/skills</a>, pasta find-skills.</p><p><b>Primeiro passo:</b> <code>npx skills add vercel-labs/skills --skill find-skills</code> e depois pergunte: "existe uma skill pra organizar minhas planilhas?"</p></div></details>
@@ -583,10 +243,10 @@ footer .marca{font:800 15px "Archivo";color:var(--cream)}
       <article class="caixa" data-slug="a-serie">
         <div class="cabeca">
           <span class="ic" aria-hidden="true"></span>
-          <div><p class="de">Palavra SÉRIE</p><h3>Série de desenho sem câmera: o passo a passo</h3></div>
+          <div><p class="de">Quem comentou <b>série</b></p><h3>Série de desenho sem câmera: o passo a passo</h3></div>
         </div>
         <p class="resumo">O caminho que eu uso na série dos goblins: roteiro, voz, imagens, animação em código e o truque que faz o pessoal comentar.</p>
-        <button class="bt abrir" type="button">Abrir este material</button>
+        <button class="btn abrir" type="button">Abrir este material</button>
         <div class="dentro" hidden>
           <p>Faça um episódio curto primeiro (uns 60 segundos). Confira as condições de cada ferramenta na sua conta antes de começar.</p>
           <details open><summary>1. Roteiro com o Claude</summary><div><p>Funciona no app do Claude. Copie, troque o que está entre colchetes e cole:</p><p><code>Você é roteirista de uma série curta pro Instagram (reel vertical de 60 a 80 segundos). Série: [nome e mundo da série]. Personagens fixos: [nome e jeito de cada um]. O episódio anterior terminou assim: [resumo]. Personagens novos deste episódio, de quem comentou no último: [@ e o que cada pessoa pediu]. Escreva a narração em texto corrido, no máximo 180 palavras, nesta ordem: 1) um fato com número real (ex.: quantos seguidores a conta tinha ontem e tem hoje); 2) o evento da noite; 3) os personagens novos entrando, cada um com uma tarefa; 4) um problema que cresce; 5) uma pista ou reviravolta; 6) "comenta o personagem que você quer ser e segue a conta"; 7) uma frase de teaser do próximo episódio. Depois, faça a lista de cenas: o que aparece na tela em cada frase.</code></p></div></details>
@@ -600,10 +260,10 @@ footer .marca{font:800 15px "Archivo";color:var(--cream)}
       <article class="caixa" data-slug="a-5-plugins">
         <div class="cabeca">
           <span class="ic" aria-hidden="true"></span>
-          <div><p class="de">Palavra PLUGIN</p><h3>Os 5 plugins pra parar de bater limite no Claude</h3></div>
+          <div><p class="de">Quem comentou <b>plugin</b></p><h3>Os 5 plugins pra parar de bater limite no Claude</h3></div>
         </div>
         <p class="resumo">O que cada um faz, o link oficial e o primeiro passo pra começar.</p>
-        <button class="bt abrir" type="button">Abrir este material</button>
+        <button class="btn abrir" type="button">Abrir este material</button>
         <div class="dentro" hidden>
           <p>Confira sempre o repositório oficial antes de instalar. Comece por um só e teste por alguns dias.</p>
           <details open><summary>OmniRoute</summary><div><p>Um gateway gratuito de código aberto: você usa um endereço só e ele reparte o trabalho entre vários provedores de IA, inclusive opções grátis. É o que ajuda quando o limite de um acaba.</p><p>Link oficial: <a href="https://github.com/cheaper-inference/OmniRoute" target="_blank" rel="noopener">github.com/cheaper-inference/OmniRoute</a></p><p><b>Primeiro passo:</b> siga a instalação do README do projeto.</p></div></details>
@@ -617,10 +277,10 @@ footer .marca{font:800 15px "Archivo";color:var(--cream)}
       <article class="caixa" data-slug="a-5-skills">
         <div class="cabeca">
           <span class="ic" aria-hidden="true"></span>
-          <div><p class="de">Palavra SKILL</p><h3>As 5 skills do Claude que eu mais uso</h3></div>
+          <div><p class="de">Quem comentou <b>skill</b></p><h3>As 5 skills do Claude que eu mais uso</h3></div>
         </div>
         <p class="resumo">Pra que serve cada uma, o link oficial e o primeiro passo pra começar.</p>
-        <button class="bt abrir" type="button">Abrir este material</button>
+        <button class="btn abrir" type="button">Abrir este material</button>
         <div class="dentro" hidden>
           <p>Comece por uma só e use por uma semana antes de pegar a próxima.</p>
           <details open><summary>humanizer</summary><div><p>Tira o jeito de texto de robô do que o Claude escreve. Use no fim, com o texto já pronto.</p><p>Link oficial: <a href="https://github.com/blader/humanizer" target="_blank" rel="noopener">github.com/blader/humanizer</a></p><p><b>Primeiro passo:</b> <code>npx skills add blader/humanizer</code></p></div></details>
@@ -630,8 +290,6 @@ footer .marca{font:800 15px "Archivo";color:var(--cream)}
       <details><summary>skill-creator</summary><div><p>A skill que cria skills. É o item do chefão: você explica uma tarefa repetida uma vez e ela vira uma skill sua.</p><p>Link oficial: <a href="https://github.com/anthropics/skills/tree/main/skills/skill-creator" target="_blank" rel="noopener">github.com/anthropics/skills</a>, pasta skill-creator.</p><p><b>Primeiro passo:</b> siga a instalação do README e diga: "crie uma skill para esta tarefa que eu faço toda semana".</p></div></details>
         </div>
       </article>
-
-    
     </div>
 
     <form id="form-lead" novalidate hidden>
@@ -641,25 +299,106 @@ footer .marca{font:800 15px "Archivo";color:var(--cream)}
       <label class="campo">Celular com DDD<input name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="31 99999-9999" required></label>
       <input class="oculto" name="site_url" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="aceite"><input type="checkbox" name="consentimento" required><span>Aceito receber conteúdo e ofertas da JGA por WhatsApp e e-mail, e concordo com a <a href="https://gojira1998.github.io/jga-site/privacidade.html" target="_blank" rel="noopener">política de privacidade</a>. Posso sair quando quiser.</span></label>
-      <button class="bt" type="submit">Abrir o material</button>
+      <button class="btn" type="submit">Abrir o material</button>
       <p id="msg-erro" role="alert"></p>
       <p class="nota">Seus dados ficam só com a JGA. É uma vez só: os próximos materiais abrem com um toque.</p>
     </form>
   </div>
 </section>
 
+<section class="jga" id="jga" aria-labelledby="h-jga">
+ <div class="cx">
+  <div class="moldura-jga rv">
+   <div class="jga-in">
+    <div class="marca"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 12L12 36M24 12l12 24M12 36h24" stroke="#E5781B" stroke-width="2.5"/><circle cx="24" cy="12" r="5" fill="#F6F5F3"/><circle cx="12" cy="36" r="5" fill="#F6F5F3"/><circle cx="36" cy="36" r="5" fill="#F6F5F3"/></svg><span>JGA <small>a agência do João</small></span></div>
+    <h2 id="h-jga"><span class="prata">Tudo isso que eu mostro aqui,</span><em>a JGA monta pra sua empresa.</em></h2>
+    <p class="sub">Os mesmos agentes, automações e vídeos dos posts, feitos sob medida pro seu negócio. Você acompanha e aprova tudo pelo WhatsApp, de qualquer lugar do Brasil.</p>
+    <ul class="serv">
+<li><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 8.5h19" stroke="currentColor" stroke-width="1.8"/><circle cx="5.6" cy="6.3" r=".9" fill="currentColor"/><circle cx="8.3" cy="6.3" r=".9" fill="currentColor"/><path d="M6.5 13h6M6.5 16h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><span><b>Sites</b><span>Rápidos, bonitos e feitos pra levar o cliente direto pro seu WhatsApp.</span></span></li>
+<li><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18.5" cy="7" r="1.8" fill="currentColor"/><circle cx="5.5" cy="17" r="1.8" fill="currentColor"/></svg></span><span><b>Automações</b><span>Aquela tarefa que se repete todo dia passa a rodar sozinha.</span></span></li>
+<li><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7.5" width="16" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.5V4M12 4h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="13.2" r="1.4" fill="currentColor"/><circle cx="15" cy="13.2" r="1.4" fill="currentColor"/><path d="M9.5 16.6h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><span><b>Agentes de IA</b><span>Atendimento que responde, tira dúvida e marca horário pra você.</span></span></li>
+<li><span class="si"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 10.5l5-3v9l-5-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9.5v5l4-2.5z" fill="currentColor"/></svg></span><span><b>Vídeos animados</b><span>Reels e vídeos animados com IA pra sua marca aparecer.</span></span></li>
+    </ul>
+    <div class="acoes">
+     <a class="btn" href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Conhecer a JGA</a>
+     <a class="btn sec" href="https://wa.me/5531998234864?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20de%20b%C3%B4nus%20do%20%40gojira.ai.1998%20e%20quero%20saber%20como%20a%20JGA%20pode%20ajudar%20a%20minha%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 9.5c.3 2.3 2.2 4.2 4.5 4.6l1.2-1.2 1.8.9c-.2 1-1 1.7-2 1.7A6 6 0 0 1 8.3 9.3c0-1 .7-1.8 1.7-2l.9 1.8z" fill="currentColor"/></svg>Chamar no WhatsApp</a>
+    </div>
+    <p class="nota">Veja os trabalhos, os preços e como funciona no site da JGA.</p>
+   </div>
+  </div>
+ </div>
+</section>
 
+<section class="yt" id="renda-youtube" aria-labelledby="h-yt">
+  <div class="cx">
+    <h2 class="h2 rv" id="h-yt"><span class="prata">Renda extra no YouTube</span><em>com IA, do zero.</em></h2>
+    <p class="sub rv">Cinco dicas e quatro prompts pra você começar com direção. O passo a passo completo está no PDF, logo depois.</p>
+    <p class="aviso-yt rv">Sem promessa de ganho. Canal que rende exige constância, teste e paciência, e o resultado muda de pessoa pra pessoa.</p>
+    <ul class="dicas">
+      <li class="rv"><h3>Escolha o nicho por três filtros</h3><p>Tem gente que assiste, tem anunciante que paga bem naquele assunto e você aguenta produzir cinquenta vídeos sobre ele. Se falhar em um, procure outro.</p></li>
+      <li class="rv"><h3>Procure o canal pequeno com vídeo grande</h3><p>Um canal novo com um vídeo muito acima da média mostra um tema que o público quer. É ali que está a pista, não nos gigantes.</p></li>
+      <li class="rv"><h3>Pense no título antes do roteiro</h3><p>Se você não consegue escrever um título que dá vontade de clicar, a ideia ainda não está pronta. Resolva isso primeiro.</p></li>
+      <li class="rv"><h3>Os primeiros trinta segundos pagam a conta</h3><p>Diga logo o que a pessoa vai ter no fim do vídeo e comece a entregar. Enrolação no começo é a maior causa de gente saindo.</p></li>
+      <li class="rv"><h3>IA ajuda, mas não assina por você</h3><p>Use pra ganhar velocidade, não pra despejar vídeo igual em série. O canal precisa de um ponto de vista e de um jeito próprio de contar.</p></li>
+    </ul>
+    <div class="prompts rv">
+      <h3>Prompts prontos pra copiar</h3>
+      <p>Troque o que está entre colchetes e cole na IA que você usa. Toque num prompt pra abrir.</p>
+      <details open><summary>1. Achar um nicho com os três filtros</summary><div><p><code id="yt-p1">Quero abrir um canal no YouTube em português do Brasil. Meus interesses: [liste 3 a 5]. Tempo por semana: [horas]. Me proponha 8 nichos. Pra cada um, dê uma nota de 1 a 5 em: interesse do público, valor que anunciantes costumam pagar, e facilidade de eu produzir 50 vídeos. Diga o risco de cada nicho e qual você escolheria pra um iniciante, explicando por quê. Se não tiver certeza de algum dado, avise em vez de inventar.</code></p><button class="btn sec yt-copiar" type="button" data-alvo="yt-p1">Copiar prompt</button></div></details>
+      <details><summary>2. Modelar um canal de sucesso sem copiar</summary><div><p><code id="yt-p2">Vou te colar os títulos e as descrições dos 15 vídeos de maior sucesso de um canal do meu nicho: [cole aqui]. Analise o que eles têm em comum: tipo de promessa, estrutura do título, tema, formato. Não copie nada. Me diga quais padrões se repetem e proponha 10 ideias de vídeo para o meu canal, com ângulo e título meus, que usem esses padrões sem imitar nenhum vídeo existente.</code></p><button class="btn sec yt-copiar" type="button" data-alvo="yt-p2">Copiar prompt</button></div></details>
+      <details><summary>3. Roteiro com começo, meio e fim</summary><div><p><code id="yt-p3">Escreva o roteiro de um vídeo de [duração] minutos sobre [tema] para [público]. Comece com uma frase que prometa o resultado do vídeo. Divida em partes curtas, cada uma com um exemplo concreto. Use frases curtas, linguagem falada e nenhum termo difícil sem explicar. Termine com um único pedido ao espectador. Marque entre colchetes onde entra imagem ou tela.</code></p><button class="btn sec yt-copiar" type="button" data-alvo="yt-p3">Copiar prompt</button></div></details>
+      <details><summary>4. Dez títulos pra escolher</summary><div><p><code id="yt-p4">O vídeo é sobre [tema] e a promessa é [o que a pessoa ganha]. Escreva 10 títulos com até 60 caracteres, sem exagero e sem prometer o que o vídeo não entrega. Misture curiosidade, número e resultado. Depois aponte os 3 mais fortes e diga por quê.</code></p><button class="btn sec yt-copiar" type="button" data-alvo="yt-p4">Copiar prompt</button></div></details>
+    </div>
+
+    <div class="pdf rv" id="pdf-youtube">
+     <div class="pdf-in">
+      <span class="k">PDF completo</span>
+      <h3>Do nicho ao canal monetizado, <em>sem pular etapa.</em></h3>
+      <p class="sub">O que as dicas acima não cabem numa página: o método inteiro, escrito pra quem nunca publicou um vídeo.</p>
+      <div class="cols">
+        <div><h4>O que você ganha</h4><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Um caminho em ordem, da escolha do nicho à análise das métricas.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Clareza sobre o que a plataforma exige pra pagar um canal.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Segurança pra usar IA sem cair em direito autoral ou monetização negada.</span></li></ul></div>
+        <div><h4>Pra quem é</h4><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quem quer começar um canal e não sabe por onde.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quem já postou e não vê o canal andar.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Quem quer usar IA no processo sem virar canal genérico.</span></li></ul></div>
+        <div><h4>O que tem dentro</h4><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Escolha de nicho e modelagem de canais, passo a passo.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Roteiro, voz, edição com IA, título, thumbnail e SEO.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Propriedade intelectual, métricas, requisitos de monetização, rotina e erros comuns.</span></li></ul></div>
+      </div>
+      <div class="compra">
+        <div class="preco"><small>pagamento único</small>R$ 14,90</div>
+        <p>PDF digital, acesso pela Kiwify logo após a compra. Não é promessa de ganho: é um método pra você aplicar e testar.</p>
+        <a class="btn" href="https://pay.kiwify.com.br/JAmk0LF" target="_blank" rel="noopener">Quero o PDF por R$ 14,90</a>
+      </div>
+     </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="cx">
-    <p class="marca">João Gabriel, da <a href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">JGA Serviços de IA</a></p>
-    <p><a href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Site da JGA</a> · <a href="https://www.instagram.com/joaoagents.ia/" target="_blank" rel="noopener">@joaoagents.ia no Instagram</a></p>
-    <p>JGA Serviços de IA, João Gabriel Alves, Sete Lagoas, MG</p>
-    <p><a href="https://gojira1998.github.io/jga-site/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
-  </div>
+ <div class="cx rod">
+  <div class="barra"><div class="av"><img src="assets/jabr-av.webp" alt="" width="56" height="56" fetchpriority="high"></div><div class="quem"><b class="prata">João Agents IA BR</b><span>@gojira.ai.1998</span></div></div>
+  <nav aria-label="Links">
+   <a href="https://www.youtube.com/@joaoagentsiabr" target="_blank" rel="noopener">YouTube</a>
+   <a href="https://www.instagram.com/gojira.ai.1998/" target="_blank" rel="noopener">Instagram</a>
+   <a href="https://www.tiktok.com/@gojira.ia_" target="_blank" rel="noopener">TikTok</a>
+   <a href="https://gojira1998.github.io/jga-site/" target="_blank" rel="noopener">Site da JGA</a>
+   <a href="https://gojira1998.github.io/jga-site/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>
+  </nav>
+  <p>JGA Serviços de IA, João Gabriel Alves, Sete Lagoas, MG</p>
+ </div>
 </footer>
 
+<script>
+(function(){
+  [].forEach.call(document.querySelectorAll(".yt-copiar"),function(b){
+    b.addEventListener("click",function(){
+      var el=document.getElementById(b.getAttribute("data-alvo")),t=el.textContent;
+      function ok(){var o=b.textContent;b.textContent="Copiado";setTimeout(function(){b.textContent=o},1800)}
+      function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand("copy");ok()}catch(e){}}
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,sel)}else{sel()}
+    });
+  });
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  [].forEach.call(document.querySelectorAll(".lk,.btn"),function(b){b.addEventListener("pointerdown",function(e){var r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.createElement("span");s.className="rip";s.style.cssText="width:"+d+"px;height:"+d+"px;left:"+(e.clientX-r.left-d/2)+"px;top:"+(e.clientY-r.top-d/2)+"px";b.appendChild(s);setTimeout(function(){s.remove()},650)})});
+})();
+</script>
 <script src="leads-config.js"></script>
 <script src="pagina.js"></script>
 </body>
